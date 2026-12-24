@@ -1,0 +1,36 @@
+{
+  "eos_id": "eos1d7r",
+  "slug": "small-world-zinc",
+  "task": "Sampling",
+  "subtask": "Similarity search",
+  "status": "pointers_only",
+  "caveat": "Nothing is trained. The search runs on the public SmallWorld server, on whichever enabled ZINC map is the largest when the model runs, so the library can change over time.",
+  "licence_note": "ZINC gives no open licence, hence NOASSERTION, copied from the October record.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "zinc20-all-25q2",
+      "status": "pointer",
+      "dataset_role": "search-library",
+      "dataset": "ZINC20, SmallWorld map ZINC20-All-25Q2",
+      "n_compounds": 1907324517,
+      "label_type": "none",
+      "reason_code": "remote_service",
+      "reason": "Searched live on the SmallWorld server; the model holds no copy. The library has 1.9 billion molecules.",
+      "dataset_url": "https://zinc20.docking.org/",
+      "data_license": "NOASSERTION",
+      "data_license_basis": "unrecorded",
+      "evidence": "model/framework/code/similarity.py, get_maps(), picks the enabled ZINC map with the most entries; https://sw.docking.org/search/maps lists ZINC20-All-25Q2 with 1,907,324,517 entries (checked 2026-12-24).",
+      "confidence": "high",
+      "note": "The map zinc20-forsale-25Q2 has the same number of entries; the code keeps the first one listed."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
